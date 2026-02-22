@@ -1,0 +1,135 @@
+/* ===== GLOBAL STYLING ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    overflow: hidden;
+}
+
+/* ===== ANIMATED BACKGROUND ===== */
+.background-animation {
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.15) 10%, transparent 10%);
+    background-size: 50px 50px;
+    animation: moveBg 20s linear infinite;
+}
+
+@keyframes moveBg {
+    from { transform: translate(0,0); }
+    to { transform: translate(-50px,-50px); }
+}
+
+/* ===== MAIN CARD ===== */
+.card {
+    position: relative;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    width: 450px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 25px 45px rgba(0,0,0,0.3);
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+    color: #ffffff;
+    margin-bottom: 10px;
+    font-size: 26px;
+}
+
+.subtitle {
+    color: #e0e0e0;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+/* ===== FILE UPLOAD ===== */
+.file-upload {
+    display: inline-block;
+    padding: 12px 20px;
+    background: rgba(255,255,255,0.2);
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.file-upload:hover {
+    background: rgba(255,255,255,0.4);
+    transform: scale(1.05);
+}
+
+.file-upload input {
+    display: none;
+}
+
+/* ===== BUTTON ===== */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* ===== RESULT BOX ===== */
+.result {
+    margin-top: 25px;
+    padding: 15px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 12px;
+    animation: popIn 0.5s ease;
+}
+
+@keyframes popIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+.result h2 {
+    color: white;
+    margin-bottom: 5px;
+}
+
+.result p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+}
+video {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+#result {
+    margin-top: 20px;
+    color: white;
+}
